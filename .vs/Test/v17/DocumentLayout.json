@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\Test\\",
+  "WorkspaceRootPath": "E:\\learn\\Test\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1D5BC966-EB88-4F07-B82A-9B66619A95BD}|\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F.csproj|c:\\users\\administrator\\source\\repos\\test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1D5BC966-EB88-4F07-B82A-9B66619A95BD}|\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F.csproj|solutionrelative:\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6F30EB2D-C8DA-4A3E-AF23-B20C43C0CF7A}|Test\\Test.csproj|E:\\learn\\Test\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F30EB2D-C8DA-4A3E-AF23-B20C43C0CF7A}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F30EB2D-C8DA-4A3E-AF23-B20C43C0CF7A}|Test\\Test.csproj|C:\\Users\\Administrator\\source\\repos\\Test\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F30EB2D-C8DA-4A3E-AF23-B20C43C0CF7A}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1D5BC966-EB88-4F07-B82A-9B66619A95BD}|\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F.csproj|e:\\learn\\test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D5BC966-EB88-4F07-B82A-9B66619A95BD}|\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F.csproj|solutionrelative:\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 130,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,11 +30,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
+              "DocumentMoniker": "E:\\learn\\Test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
               "RelativeDocumentMoniker": "\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
+              "ToolTip": "E:\\learn\\Test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
               "RelativeToolTip": "\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -43,15 +43,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Test\\Test\\Program.cs",
+              "DocumentMoniker": "E:\\learn\\Test\\Test\\Program.cs",
               "RelativeDocumentMoniker": "Test\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Test\\Test\\Program.cs",
+              "ToolTip": "E:\\learn\\Test\\Test\\Program.cs",
               "RelativeToolTip": "Test\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T06:15:42.865Z"
+              "WhenOpened": "2026-12-23T06:15:42.865Z",
+              "EditorCaption": ""
             }
           ]
         }

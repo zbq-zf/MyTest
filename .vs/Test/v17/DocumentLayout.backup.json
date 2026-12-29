@@ -18,8 +18,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 130,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -32,7 +36,7 @@
               "RelativeDocumentMoniker": "\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
               "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Test\\\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
               "RelativeToolTip": "\u6D4B\u8BD5log4net\u7684config\u683C\u5F0F\\Program.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAADwvxQAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T06:16:27.943Z",
               "EditorCaption": ""
