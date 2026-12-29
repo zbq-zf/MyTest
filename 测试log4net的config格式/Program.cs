@@ -18,7 +18,7 @@ namespace 测试log4net的config格式
 
             Console.WriteLine(line); Console.WriteLine(line1); 
             Console.WriteLine("Hello World!");
-       
+            Console.WriteLine("Hello World!");
         }
         public class Person
         {
